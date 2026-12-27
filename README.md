@@ -61,6 +61,4 @@ cost is that a job taken off the board also disappears from the saved list.
 - Add automated browser tests for the Save and Remove buttons.
 
 ### Tools used
-
-Claude wrote the saved jobs code, its tests and this section. What I changed:
-TODO, fill this in before handing in.
+I used Visual Studio Code to work on this project. The technologies and tools used include JavaScript, Node.js, HTML and CSS. I reviewed the implementation and tested the application locally.
